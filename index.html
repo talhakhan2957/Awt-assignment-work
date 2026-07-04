@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University of Management and Technology – E‑Commerce Demo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>UMT E‑Shop</h1>
+    <nav class="nav">
+      <a href="#hero">Home</a>
+      <a href="#featured">Featured</a>
+      <a href="#products">Products</a>
+      <a href="#developer">Developer</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#reviews">Reviews</a>
+      <button id="cartBtn" class="cart-btn">Cart (<span id="cartCount">0</span>)</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <h2>Welcome to the Advanced Web Technology Store</h2>
+    <p>Explore dummy‑API powered products. Add, edit, delete – all in real time.</p>
+    <button id="shopNow" class="cta-btn">Shop Now</button>
+  </section>
+
+  <!-- Featured Products (advertised) -->
+  <section id="featured" class="featured">
+    <h2>Advertised Products</h2>
+    <div id="featuredGrid" class="product-grid"></div>
+  </section>
+
+  <!-- Main Products -->
+  <section id="products" class="product-section">
+    <h2>Main Products</h2>
+    <div id="productGrid" class="product-grid"></div>
+  </section>
+
+  <!-- Add Product Form -->
+  <section class="add-product">
+    <h3>Add New Product</h3>
+    <form id="addProductForm">
+      <input type="text" id="newTitle" placeholder="Title" required />
+      <input type="number" id="newPrice" placeholder="Price" step="0.01" required />
+      <input type="url" id="newImage" placeholder="Image URL" required />
+      <button type="submit">Add Product</button>
+    </form>
+  </section>
+
+  <!-- Developer Info -->
+  <section id="developer" class="developer-info">
+    <h2>Developer Info</h2>
+    <p>BS Software Engineering – Advanced Web Technology</p>
+  </section>
+
+  <!-- FAQs -->
+  <section id="faqs" class="faqs">
+    <h2>FAQs</h2>
+    <details><summary>How are products fetched?</summary>Using Fetch API to call a dummy endpoint.</details>
+    <details><summary>Can I add a product?</summary>Yes – a POST request is simulated.</details>
+    <details><summary>How to update or delete?</summary>PUT and DELETE requests are sent to the dummy API and UI updates accordingly.</details>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="reviews">
+    <h2>Reviews</h2>
+    <p>“Good one” – Talha</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Instructor: Mustansar Ali Khan | Course: Advanced Web Technology</p>
+    <p>© 2026 Developed By Talha</p>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h3>Your Cart</h3>
+      <ul id="cartItems"></ul>
+      <p>Total: $<span id="cartTotal">0.00</span></p>
+      <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
